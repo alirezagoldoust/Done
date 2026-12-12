@@ -14,8 +14,7 @@ COPY . .
 
 # NEXT_PUBLIC_ vars are inlined into the client bundle at build time, so the
 # API URL must be the one the *browser* can reach (not the compose service name).
-ARG NEXT_PUBLIC_API_BASE_URL=http://localhost:8010
-ENV NEXT_PUBLIC_API_BASE_URL=${NEXT_PUBLIC_API_BASE_URL}
+ENV NEXT_PUBLIC_API_BASE_URL=https://api.task-done.ir
 ENV NEXT_TELEMETRY_DISABLED=1
 
 RUN npm run build
